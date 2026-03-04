@@ -23,4 +23,4 @@ class Module:
         if msg.nick == self.ctx.irc.client.nickname:
             return
         if msg.text.startswith(".ping"):
-            await self.ctx.irc.msg(msg.to, "pong!")
+            await self.ctx.irc.msg(msg.to, "pong pang pong pang!")
